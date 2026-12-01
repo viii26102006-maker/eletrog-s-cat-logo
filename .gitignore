@@ -1,0 +1,12 @@
+.env
+node_modules
+dist
+.env.*
+!.env.example
+*.zip
+*.log
+.agents/
+skills-lock.json
+# mídia bruta do WhatsApp e imagem solta na raiz
+WhatsApp *
+/*-removebg-preview.png
